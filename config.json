@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "emailctringify",
+        "uuid": 118293,
+        "checksum": "6btjdh"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
